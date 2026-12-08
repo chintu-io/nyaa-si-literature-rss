@@ -15531,11 +15531,15 @@
   },
   "2192319": {
     "id": "2192319",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104825,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726202,
     "title": "Oshi to no Yuri wa Arienai! |  There's No Way I Could Date My Fave!",
     "link": "https://nyaa.si/download/2192319.torrent",
     "pub_date": "Tue, 01 Dec 2026 05:37:01 -0000",
@@ -15546,11 +15550,15 @@
   },
   "2192318": {
     "id": "2192318",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104826,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726203,
     "title": "Dealing With Mikadono Sisters is a Breeze Chapter 227 (2021) (Digital) (Anonymous) (Mikadono Sanshimai wa Angai Choroi)",
     "link": "https://nyaa.si/download/2192318.torrent",
     "pub_date": "Tue, 01 Dec 2026 05:28:16 -0000",
@@ -15561,11 +15569,15 @@
   },
   "2192308": {
     "id": "2192308",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104827,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726203,
     "title": "NeuN 01-49 (Digital)",
     "link": "https://nyaa.si/download/2192308.torrent",
     "pub_date": "Tue, 01 Dec 2026 03:07:50 -0000",
@@ -15579,8 +15591,8 @@
     "formats": [],
     "extensions": [],
     "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104827,
+    "reason": "The visible file list had none of the supported extensions (.cbz, .cbr, .epub, .pdf, .m4b).",
+    "checked_at": 1796726204,
     "title": "[CUBE] Mint na Bokura Vol 4",
     "link": "https://nyaa.si/download/2192300.torrent",
     "pub_date": "Tue, 01 Dec 2026 01:11:22 -0000",
@@ -15629,11 +15641,15 @@
   },
   "2192273": {
     "id": "2192273",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104829,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726204,
     "title": "Monthly Emaqi Volumes Update - November 2026 (Digital) (Rillant)",
     "link": "https://nyaa.si/download/2192273.torrent",
     "pub_date": "Mon, 30 Nov 2026 19:34:40 -0000",
@@ -15644,11 +15660,15 @@
   },
   "2192272": {
     "id": "2192272",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104829,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726205,
     "title": "Monthly Square Enix Manga Volumes Update - November 2026 (Digital) (Rillant)",
     "link": "https://nyaa.si/download/2192272.torrent",
     "pub_date": "Mon, 30 Nov 2026 19:34:27 -0000",
@@ -15811,11 +15831,15 @@
   },
   "2192261": {
     "id": "2192261",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104834,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726205,
     "title": "Kaya-chan wa Kowakunai | Kaya-chan Isn't Scary v01-06 (2025-2026) (Digital) (1r0n, Ushi)",
     "link": "https://nyaa.si/download/2192261.torrent",
     "pub_date": "Mon, 30 Nov 2026 19:10:20 -0000",
@@ -15921,11 +15945,15 @@
   },
   "2192236": {
     "id": "2192236",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104838,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726206,
     "title": "Cheeky Devil Copy v01 (2026) (Digital) (Ushi)",
     "link": "https://nyaa.si/download/2192236.torrent",
     "pub_date": "Mon, 30 Nov 2026 18:40:14 -0000",
@@ -15974,11 +16002,15 @@
   },
   "2192231": {
     "id": "2192231",
-    "formats": [],
-    "extensions": [],
-    "status": "unknown",
-    "reason": "No torrent-file-list container was found on the detail page.",
-    "checked_at": 1796104840,
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726206,
     "title": "Because I, the True Saint, was Banished, that Country is Done For! v01-12 (2024-2026) (Digital) (LuCaZ, Ushi)",
     "link": "https://nyaa.si/download/2192231.torrent",
     "pub_date": "Mon, 30 Nov 2026 18:34:22 -0000",
@@ -16335,7 +16367,7 @@
     "pub_date": "Thu, 03 Dec 2026 23:10:15 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193189\">#2193189 | Onani Master Kurosawa v01 (2026) (Digital) (Kaos)</a> | 556.0 MiB | Literature - English-translated | 791D74ADDB0301458DA9996FFA9A6364EB5A7C74",
     "guid": "https://nyaa.si/view/2193189",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796347370
   },
   "2193056": {
@@ -16354,7 +16386,7 @@
     "pub_date": "Thu, 03 Dec 2026 14:34:15 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193056\">#2193056 | My Hero Academia v04 (Colored) (Digital) (ColouredCouncil)</a> | 516.9 MiB | Literature - English-translated | F3A4460218439F91E0F59F27F326C1B4322B8343",
     "guid": "https://nyaa.si/view/2193056",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796347370
   },
   "2193055": {
@@ -16373,7 +16405,7 @@
     "pub_date": "Thu, 03 Dec 2026 14:33:10 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193055\">#2193055 | My Hero Academia v05 (Colored) (Digital) (ColouredCouncil)</a> | 567.8 MiB | Literature - English-translated | 3029E9C03D49692FB15C9B478FDAB7670A4565CD",
     "guid": "https://nyaa.si/view/2193055",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796347370
   },
   "2193017": {
@@ -16642,7 +16674,7 @@
     "pub_date": "Fri, 04 Dec 2026 08:24:05 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193243\">#2193243 | One Piece 1201</a> | 24.2 MiB | Literature - English-translated | 889FFC130473C12B6CEEC09BA492F9A4D5E7FF57",
     "guid": "https://nyaa.si/view/2193243",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796391315
   },
   "2193229": {
@@ -16661,7 +16693,7 @@
     "pub_date": "Fri, 04 Dec 2026 06:28:47 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193229\">#2193229 | Legend of Exorcism v01-02 [Audiobook] [Seven Seas Siren] [Stick &amp; Oak]</a> | 1.2 GiB | Literature - English-translated | F1BE303696E1FDC80FD20D570B76290E8E89A491",
     "guid": "https://nyaa.si/view/2193229",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796391315
   },
   "2193228": {
@@ -16680,7 +16712,7 @@
     "pub_date": "Fri, 04 Dec 2026 06:28:45 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193228\">#2193228 | I Got Married to the Girl I Hate Most in Class v01-03 [Audiobook] [Seven Seas Siren] [Stick &amp; Oak]</a> | 935.9 MiB | Literature - English-translated | 06CB2741AF4CDE0F73F9E753DC40347B285B3545",
     "guid": "https://nyaa.si/view/2193228",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796391315
   },
   "2193227": {
@@ -16699,7 +16731,7 @@
     "pub_date": "Fri, 04 Dec 2026 06:28:43 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193227\">#2193227 | Didn&#39;t I Say to Make My Abilities Average in the Next Life?! v01-07 [Audiobook] [Seven Seas Siren] [Stick &amp; Oak]</a> | 2.7 GiB | Literature - English-translated | 1382E37098145AA270CAC304E264E2DF4EC18DA6",
     "guid": "https://nyaa.si/view/2193227",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796391315
   },
   "2193226": {
@@ -16714,7 +16746,7 @@
     "pub_date": "Fri, 04 Dec 2026 06:28:41 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193226\">#2193226 | Adachi and Shimamura v01-13, SS1-2, 99.9 [Audiobook] [Seven Seas Siren] [Stick &amp; Oak]</a> | 3.9 GiB | Literature - English-translated | 4F36E78715BCB5F0C4C60958859AF5D3573F9E76",
     "guid": "https://nyaa.si/view/2193226",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796391315
   },
   "2193532": {
@@ -16733,7 +16765,7 @@
     "pub_date": "Fri, 04 Dec 2026 21:07:39 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193532\">#2193532 | Drops of God - Mariage v01-16 (2023-2026) (Digital) (Rillant)</a> | 4.6 GiB | Literature - English-translated | C9F9FC7E5296BFAFC685EC2CB62C8C5A02DD2F5C",
     "guid": "https://nyaa.si/view/2193532",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796420182
   },
   "2193304": {
@@ -16752,7 +16784,7 @@
     "pub_date": "Fri, 04 Dec 2026 13:43:20 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193304\">#2193304 | One Piece 1201</a> | 9.4 MiB | Literature - English-translated | 26ABB1108B778B246E54EF9248DDE38E6E8B0082",
     "guid": "https://nyaa.si/view/2193304",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796420182
   },
   "2193748": {
@@ -16767,7 +16799,7 @@
     "pub_date": "Sat, 05 Dec 2026 12:36:43 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193748\">#2193748 | Boyfriend, Sometimes Girlfriend (2025-2026) (Digital) (Rillant)</a> | 722.3 MiB | Literature - English-translated | 68A7F10B1E24008BD3BF1840DF12F9873F3D82A9",
     "guid": "https://nyaa.si/view/2193748",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796501566
   },
   "2193747": {
@@ -16782,7 +16814,7 @@
     "pub_date": "Sat, 05 Dec 2026 12:36:38 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193747\">#2193747 | Flashlight v01 (2026) (Digital) (Rillant)</a> | 176.0 MiB | Literature - English-translated | 08E638F34EA20E6798B49E66B8A7FD557BB12F47",
     "guid": "https://nyaa.si/view/2193747",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796501566
   },
   "2193746": {
@@ -16797,7 +16829,7 @@
     "pub_date": "Sat, 05 Dec 2026 12:36:33 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193746\">#2193746 | I Picked Up a No-Good, Useless Prince v01-02 (2026) (Digital) (Rillant)</a> | 399.4 MiB | Literature - English-translated | 4A0E684FD92DA0788DF0E3C861AEE78D6576D7EF",
     "guid": "https://nyaa.si/view/2193746",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796501566
   },
   "2193745": {
@@ -16812,7 +16844,7 @@
     "pub_date": "Sat, 05 Dec 2026 12:36:28 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193745\">#2193745 | My Contract With the Apothecary Monster v01-03 (2024-2026) (Digital) (Rillant)</a> | 776.8 MiB | Literature - English-translated | F05F75DA15EF6E19A2726BBE4E3845C08A9836B3",
     "guid": "https://nyaa.si/view/2193745",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796501566
   },
   "2193744": {
@@ -16827,7 +16859,7 @@
     "pub_date": "Sat, 05 Dec 2026 12:36:24 -0000",
     "description": "<a href=\"https://nyaa.si/view/2193744\">#2193744 | On-the-Job Training v01-02 (2026) (Digital) (Rillant)</a> | 563.1 MiB | Literature - English-translated | 1E03630E23E4731C978B9C648F3B5974F5C202FE",
     "guid": "https://nyaa.si/view/2193744",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796501566
   },
   "2194397": {
@@ -16842,7 +16874,7 @@
     "pub_date": "Sun, 06 Dec 2026 15:46:23 -0000",
     "description": "<a href=\"https://nyaa.si/view/2194397\">#2194397 | Weekly Viz, ShonenJump and MangaPlus Chapter Updates - Week 49 2026 (Digital) (Rillant)</a> | 1.5 GiB | Literature - English-translated | 29D872CB893C72796C7FF87F9F2C0EE963371272",
     "guid": "https://nyaa.si/view/2194397",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796582991
   },
   "2194770": {
@@ -16861,7 +16893,7 @@
     "pub_date": "Mon, 07 Dec 2026 16:12:23 -0000",
     "description": "<a href=\"https://nyaa.si/view/2194770\">#2194770 | Dealing With Mikadono Sisters is a Breeze Chapter 228 (2021) (Digital) (Anonymous) (Mikadono Sanshimai wa Angai Choroi)</a> | 23.9 MiB | Literature - English-translated | E2EE332F5AD83A7E5643E20C2B649E79E41E3EB9",
     "guid": "https://nyaa.si/view/2194770",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796686933
   },
   "2194762": {
@@ -16880,7 +16912,1038 @@
     "pub_date": "Mon, 07 Dec 2026 15:32:05 -0000",
     "description": "<a href=\"https://nyaa.si/view/2194762\">#2194762 | Dandadan 255</a> | 6.3 MiB | Literature - English-translated | 511117A8A44035E39E036137B730D2FF476144D1",
     "guid": "https://nyaa.si/view/2194762",
-    "last_seen": 1796686933,
+    "last_seen": 1796726166,
     "first_seen": 1796686933
+  },
+  "2194936": {
+    "id": "2194936",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726170,
+    "title": "A Reincarnated Witch Spells Doom v01-08 (2023-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194936.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:40:15 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194936\">#2194936 | A Reincarnated Witch Spells Doom v01-08 (2023-2026) (Digital) (1r0n, Rillant)</a> | 613.8 MiB | Literature - English-translated | DE8C41661FEA85869F17DFA28D309ED503DA5952",
+    "guid": "https://nyaa.si/view/2194936",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194935": {
+    "id": "2194935",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726170,
+    "title": "Battlefront of the Great Powers - Rekkyo Sensen v01-02 (2026) (Digital) (Rillant)",
+    "link": "https://nyaa.si/download/2194935.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:40:08 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194935\">#2194935 | Battlefront of the Great Powers - Rekkyo Sensen v01-02 (2026) (Digital) (Rillant)</a> | 156.0 MiB | Literature - English-translated | EEF766079EDA2ACC2FC615C96FC1A42E77725615",
+    "guid": "https://nyaa.si/view/2194935",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194934": {
+    "id": "2194934",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726171,
+    "title": "Beware the Villainess! v01-09 (2024-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194934.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:56 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194934\">#2194934 | Beware the Villainess! v01-09 (2024-2026) (Digital) (1r0n, Rillant)</a> | 696.8 MiB | Literature - English-translated | 76490E94D72FFB39FF18E2D5E09637B0CCA6AD51",
+    "guid": "https://nyaa.si/view/2194934",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194933": {
+    "id": "2194933",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726172,
+    "title": "Blue Period v01-18 (2020-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194933.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:50 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194933\">#2194933 | Blue Period v01-18 (2020-2026) (Digital) (1r0n, Rillant)</a> | 7.6 GiB | Literature - English-translated | AA5510FC37C969C968483635E1FB8D2C0D8E2AFC",
+    "guid": "https://nyaa.si/view/2194933",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194932": {
+    "id": "2194932",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726172,
+    "title": "Bungo Stray Dogs - The Official Comic Anthology v01-06 (2024-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194932.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:43 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194932\">#2194932 | Bungo Stray Dogs - The Official Comic Anthology v01-06 (2024-2026) (Digital) (1r0n, Rillant)</a> | 338.2 MiB | Literature - English-translated | 4033334DF155DA35DD37B2CE85F35A5CE49CD32F",
+    "guid": "https://nyaa.si/view/2194932",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194931": {
+    "id": "2194931",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726172,
+    "title": "Bungo Stray Dogs - Wan! v01-13 (2022-2026) (Digital) (Sticky Oak, Rillant)",
+    "link": "https://nyaa.si/download/2194931.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:38 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194931\">#2194931 | Bungo Stray Dogs - Wan! v01-13 (2022-2026) (Digital) (Sticky Oak, Rillant)</a> | 677.7 MiB | Literature - English-translated | 9D387AD3A429858749130DFBE6FFD7672D1712C5",
+    "guid": "https://nyaa.si/view/2194931",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194930": {
+    "id": "2194930",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726173,
+    "title": "Good Hair & Bad Habits (2026) (Digital) (Rillant)",
+    "link": "https://nyaa.si/download/2194930.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:31 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194930\">#2194930 | Good Hair &amp; Bad Habits (2026) (Digital) (Rillant)</a> | 322.0 MiB | Literature - English-translated | 6A3AE5502397081253FC1CC2F1D71D490514D115",
+    "guid": "https://nyaa.si/view/2194930",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194929": {
+    "id": "2194929",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726173,
+    "title": "I Hear the Sunspot - Four Seasons v01-03 (2023-2025) (Digital) (Rillant)",
+    "link": "https://nyaa.si/download/2194929.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:23 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194929\">#2194929 | I Hear the Sunspot - Four Seasons v01-03 (2023-2025) (Digital) (Rillant)</a> | 330.1 MiB | Literature - English-translated | AD1E9ED4A01AE7DE8E357F73698392BF63E7B934",
+    "guid": "https://nyaa.si/view/2194929",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194928": {
+    "id": "2194928",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726174,
+    "title": "I Want to Be a Receptionist in This Magical World v01-08 (2023-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194928.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:12 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194928\">#2194928 | I Want to Be a Receptionist in This Magical World v01-08 (2023-2026) (Digital) (1r0n, Rillant)</a> | 556.0 MiB | Literature - English-translated | 59C5371FECC68764C5841672302AEBABB511E35B",
+    "guid": "https://nyaa.si/view/2194928",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194927": {
+    "id": "2194927",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726175,
+    "title": "Kakegurui - Compulsive Gambler v01-20 (2017-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194927.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:39:05 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194927\">#2194927 | Kakegurui - Compulsive Gambler v01-20 (2017-2026) (Digital) (1r0n, Rillant)</a> | 2.0 GiB | Literature - English-translated | 117AF13E419A4ED144FB6E6ED326B54C85FB60F4",
+    "guid": "https://nyaa.si/view/2194927",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194926": {
+    "id": "2194926",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726175,
+    "title": "Overgeared v01-12 (2023-2026) (Digital) (LuCaZ, Rillant)",
+    "link": "https://nyaa.si/download/2194926.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:38:58 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194926\">#2194926 | Overgeared v01-12 (2023-2026) (Digital) (LuCaZ, Rillant)</a> | 1.1 GiB | Literature - English-translated | 0BDAE36CB650C85ABCD86B8B2446344D7061F81C",
+    "guid": "https://nyaa.si/view/2194926",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194925": {
+    "id": "2194925",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726176,
+    "title": "Spirits & Cat Ears (2017-2023) (Digital) (danke-Empire, Uasaha, Rurika, Rillant)",
+    "link": "https://nyaa.si/download/2194925.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:38:38 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194925\">#2194925 | Spirits &amp; Cat Ears (2017-2023) (Digital) (danke-Empire, Uasaha, Rurika, Rillant)</a> | 1.1 GiB | Literature - English-translated | BEEE927A97098573F770C0F5ED332CCC454016A9",
+    "guid": "https://nyaa.si/view/2194925",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194924": {
+    "id": "2194924",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726177,
+    "title": "Stomp, Kick, Love v01-04 (2024-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194924.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:38:23 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194924\">#2194924 | Stomp, Kick, Love v01-04 (2024-2026) (Digital) (1r0n, Rillant)</a> | 299.7 MiB | Literature - English-translated | 3D5682CBD1FCA86E283987CA0B23ACC119D81DAC",
+    "guid": "https://nyaa.si/view/2194924",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194923": {
+    "id": "2194923",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726177,
+    "title": "The Fiancée Chosen by the Ring v01-07 (2022-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194923.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:38:18 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194923\">#2194923 | The Fiancée Chosen by the Ring v01-07 (2022-2026) (Digital) (1r0n, Rillant)</a> | 487.9 MiB | Literature - English-translated | BE3C6F33E3E2F870166FCE2DA9C55D7E0AFA3365",
+    "guid": "https://nyaa.si/view/2194923",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194922": {
+    "id": "2194922",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726177,
+    "title": "The Heroic Tale of the Villainous Prince (2025-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194922.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:38:11 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194922\">#2194922 | The Heroic Tale of the Villainous Prince (2025-2026) (Digital) (1r0n, Rillant)</a> | 227.4 MiB | Literature - English-translated | 1D2D126AE1F5E7DA57495CF407DE1468C5BF71D8",
+    "guid": "https://nyaa.si/view/2194922",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194921": {
+    "id": "2194921",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726178,
+    "title": "The Princess of Convenient Plot Devices v01-06 (2023-2026) (Digital) (1r0n, Rillant)",
+    "link": "https://nyaa.si/download/2194921.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:38:05 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194921\">#2194921 | The Princess of Convenient Plot Devices v01-06 (2023-2026) (Digital) (1r0n, Rillant)</a> | 475.3 MiB | Literature - English-translated | 430755B55E2890EFE20798051D4529BA28B43929",
+    "guid": "https://nyaa.si/view/2194921",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194920": {
+    "id": "2194920",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726178,
+    "title": "The White Cat's Revenge as Plotted from the Dragon King's Lap v01-05 (2020-2026) (Digital) (LuCaZ, Rillant)",
+    "link": "https://nyaa.si/download/2194920.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:38:00 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194920\">#2194920 | The White Cat&#39;s Revenge as Plotted from the Dragon King&#39;s Lap v01-05 (2020-2026) (Digital) (LuCaZ, Rillant)</a> | 337.2 MiB | Literature - English-translated | C6B1B49108DBB2599F8EFFF259C4502A08C73EA1",
+    "guid": "https://nyaa.si/view/2194920",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194919": {
+    "id": "2194919",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726179,
+    "title": "Vampire Knight Memories (2017-2029) (Digital) (Rillant)",
+    "link": "https://nyaa.si/download/2194919.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:37:53 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194919\">#2194919 | Vampire Knight Memories (2017-2029) (Digital) (Rillant)</a> | 2.6 GiB | Literature - English-translated | E21637832BD7C112C85E7C19797BAD4905438546",
+    "guid": "https://nyaa.si/view/2194919",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194912": {
+    "id": "2194912",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726180,
+    "title": "Blue Lock Full Color Selection v01-03 (2026) (Digital) (Stick)",
+    "link": "https://nyaa.si/download/2194912.torrent",
+    "pub_date": "Tue, 08 Dec 2026 08:05:29 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194912\">#2194912 | Blue Lock Full Color Selection v01-03 (2026) (Digital) (Stick)</a> | 2.6 GiB | Literature - English-translated | 6823001AFD9A56B4779FC868A0E159C6DD112774",
+    "guid": "https://nyaa.si/view/2194912",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194910": {
+    "id": "2194910",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726180,
+    "title": "I Became the Strongest Adventurer in the World Thanks to Perfect Drops 000-029 as v01-03 (Digital-Compilation) (Oak-AVIF) [Completed]",
+    "link": "https://nyaa.si/download/2194910.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:25:45 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194910\">#2194910 | I Became the Strongest Adventurer in the World Thanks to Perfect Drops 000-029 as v01-03 (Digital-Compilation) (Oak-AVIF) [Completed]</a> | 1000.6 MiB | Literature - English-translated | 190B5697F95355A06B9F8862D918EAE73854DC0C",
+    "guid": "https://nyaa.si/view/2194910",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194909": {
+    "id": "2194909",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726181,
+    "title": "I Became the Strongest Adventurer in the World Thanks to Perfect Drops 000-029 as v01-03 (Digital-Compilation) (Oak) [Completed]",
+    "link": "https://nyaa.si/download/2194909.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:25:39 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194909\">#2194909 | I Became the Strongest Adventurer in the World Thanks to Perfect Drops 000-029 as v01-03 (Digital-Compilation) (Oak) [Completed]</a> | 845.7 MiB | Literature - English-translated | B80F49F10571598202F52F083A1185881B60A21A",
+    "guid": "https://nyaa.si/view/2194909",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194908": {
+    "id": "2194908",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726181,
+    "title": "I Became the Strongest Adventurer in the World Thanks to Perfect Drops 000-029 (2026) (Digital) (Oak) [Completed]",
+    "link": "https://nyaa.si/download/2194908.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:25:33 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194908\">#2194908 | I Became the Strongest Adventurer in the World Thanks to Perfect Drops 000-029 (2026) (Digital) (Oak) [Completed]</a> | 828.9 MiB | Literature - English-translated | FB7A2D819D77795CFD7621FF9FDC94B6812D4B35",
+    "guid": "https://nyaa.si/view/2194908",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194907": {
+    "id": "2194907",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726182,
+    "title": "Ogre Craft 001-016 as v01-02 + 017-020 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194907.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:13:29 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194907\">#2194907 | Ogre Craft 001-016 as v01-02 + 017-020 (Digital-Compilation) (Oak)</a> | 321.7 MiB | Literature - English-translated | DC86DE3EDD4C0262581C7F16F65E7D22D3A4D55E",
+    "guid": "https://nyaa.si/view/2194907",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194906": {
+    "id": "2194906",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726184,
+    "title": "Ogre Craft 001-020 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194906.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:13:25 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194906\">#2194906 | Ogre Craft 001-020 (2026) (Digital) (Oak)</a> | 296.2 MiB | Literature - English-translated | F1A2779118626B55C4EE9F0886AF271CA95D6655",
+    "guid": "https://nyaa.si/view/2194906",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194905": {
+    "id": "2194905",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726184,
+    "title": "My Fatal Touch Didn't Kill the Prince 001-010 as v01-02 + 011-013 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194905.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:06:13 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194905\">#2194905 | My Fatal Touch Didn&#39;t Kill the Prince 001-010 as v01-02 + 011-013 (Digital-Compilation) (Oak)</a> | 466.7 MiB | Literature - English-translated | 4569260EC79BB5DCA73420AA2C4DFEB94222FF56",
+    "guid": "https://nyaa.si/view/2194905",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194904": {
+    "id": "2194904",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726185,
+    "title": "My Fatal Touch Didn't Kill the Prince 001-013 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194904.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:06:09 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194904\">#2194904 | My Fatal Touch Didn&#39;t Kill the Prince 001-013 (2026) (Digital) (Oak)</a> | 455.8 MiB | Literature - English-translated | 8D415E2144D54DFEF249AD5550FAD0DF6B68E149",
+    "guid": "https://nyaa.si/view/2194904",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194903": {
+    "id": "2194903",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726185,
+    "title": "Matchmade by Minis - These Toddlers Set Me Up With The Prime Minister's Aide! 001-010 as v01-02 + 011-014 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194903.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:06:04 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194903\">#2194903 | Matchmade by Minis - These Toddlers Set Me Up With The Prime Minister&#39;s Aide! 001-010 as v01-02 + 011-014 (Digital-Compilation) (Oak)</a> | 520.8 MiB | Literature - English-translated | 85676E9A64264BB208E255BFE84D6E7A0D95FBAF",
+    "guid": "https://nyaa.si/view/2194903",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194902": {
+    "id": "2194902",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726186,
+    "title": "Matchmade by Minis - These Toddlers Set Me Up With The Prime Minister's Aide! 001-014 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194902.torrent",
+    "pub_date": "Tue, 08 Dec 2026 06:05:50 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194902\">#2194902 | Matchmade by Minis - These Toddlers Set Me Up With The Prime Minister&#39;s Aide! 001-014 (2026) (Digital) (Oak)</a> | 502.6 MiB | Literature - English-translated | E8D34C2563E3602C39180A04867101E7D9632EAD",
+    "guid": "https://nyaa.si/view/2194902",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194901": {
+    "id": "2194901",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726186,
+    "title": "Kuroi-chan, The Untalkative But Upbeat Black Cat Girl 001-016 as v01-02 + 017-018 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194901.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:47:51 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194901\">#2194901 | Kuroi-chan, The Untalkative But Upbeat Black Cat Girl 001-016 as v01-02 + 017-018 (Digital-Compilation) (Oak)</a> | 394.0 MiB | Literature - English-translated | 74AC63E7469E09255C99F162B43DAE42B07BDFDD",
+    "guid": "https://nyaa.si/view/2194901",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194900": {
+    "id": "2194900",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726188,
+    "title": "Kuroi-chan, The Untalkative But Upbeat Black Cat Girl 001-018 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194900.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:47:47 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194900\">#2194900 | Kuroi-chan, The Untalkative But Upbeat Black Cat Girl 001-018 (2026) (Digital) (Oak)</a> | 369.4 MiB | Literature - English-translated | AA23E81ABA0A69CB1A45A297A1510288381C269F",
+    "guid": "https://nyaa.si/view/2194900",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194899": {
+    "id": "2194899",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726187,
+    "title": "I'm Glad My Twin Banished Me! 001-005 as v01 + 006-007 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194899.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:47:44 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194899\">#2194899 | I&#39;m Glad My Twin Banished Me! 001-005 as v01 + 006-007 (Digital-Compilation) (Oak)</a> | 241.1 MiB | Literature - English-translated | 5812F7F684B6406DA0046431716C7D22130D2B4A",
+    "guid": "https://nyaa.si/view/2194899",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194898": {
+    "id": "2194898",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726188,
+    "title": "I'm Glad My Twin Banished Me! 001-007 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194898.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:47:40 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194898\">#2194898 | I&#39;m Glad My Twin Banished Me! 001-007 (2026) (Digital) (Oak)</a> | 234.8 MiB | Literature - English-translated | D3C6D72C4907332B87F0CCD4CCC76D545DF6BE24",
+    "guid": "https://nyaa.si/view/2194898",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194892": {
+    "id": "2194892",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726189,
+    "title": "Homeless Saint in the Abandoned Park 001-004 as v01 + 005 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194892.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:45 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194892\">#2194892 | Homeless Saint in the Abandoned Park 001-004 as v01 + 005 (Digital-Compilation) (Oak)</a> | 224.4 MiB | Literature - English-translated | 137BA75F8B5103E076A80776BA150DA8A29BF240",
+    "guid": "https://nyaa.si/view/2194892",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194891": {
+    "id": "2194891",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726189,
+    "title": "Homeless Saint in the Abandoned Park 001-005 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194891.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:41 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194891\">#2194891 | Homeless Saint in the Abandoned Park 001-005 (2026) (Digital) (Oak)</a> | 215.8 MiB | Literature - English-translated | 9CD86F7C6EBB60847326A7086B770433EAEA3309",
+    "guid": "https://nyaa.si/view/2194891",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194890": {
+    "id": "2194890",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726190,
+    "title": "Fake Empress_! That's My Dream Job! 001-009 as v01-02 + 010-013 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194890.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:38 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194890\">#2194890 | Fake Empress_! That&#39;s My Dream Job! 001-009 as v01-02 + 010-013 (Digital-Compilation) (Oak)</a> | 585.0 MiB | Literature - English-translated | 1E4C90606833CA9619F3E3F7E7322A5F5A93C368",
+    "guid": "https://nyaa.si/view/2194890",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194889": {
+    "id": "2194889",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726190,
+    "title": "Fake Empress_! That's My Dream Job! 001-013 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194889.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:33 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194889\">#2194889 | Fake Empress_! That&#39;s My Dream Job! 001-013 (2026) (Digital) (Oak)</a> | 565.1 MiB | Literature - English-translated | 7CD46E3123E77FF1764BF5FA99A267E9AC48828B",
+    "guid": "https://nyaa.si/view/2194889",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194888": {
+    "id": "2194888",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726191,
+    "title": "Date or Kill - A Match Made in Secrecy 001-009 as v01-02 + 010 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194888.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:30 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194888\">#2194888 | Date or Kill - A Match Made in Secrecy 001-009 as v01-02 + 010 (Digital-Compilation) (Oak)</a> | 463.0 MiB | Literature - English-translated | B9B3B75E853A24F29E2014AF6F11504AE0B64B17",
+    "guid": "https://nyaa.si/view/2194888",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194887": {
+    "id": "2194887",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726191,
+    "title": "Date or Kill - A Match Made in Secrecy 001-010 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194887.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:26 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194887\">#2194887 | Date or Kill - A Match Made in Secrecy 001-010 (2026) (Digital) (Oak)</a> | 445.7 MiB | Literature - English-translated | E30ADB7CF941DF87854B3FD5A8F48B1E0FF995E2",
+    "guid": "https://nyaa.si/view/2194887",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194886": {
+    "id": "2194886",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726192,
+    "title": "A Strategist's Second Chance to Save His Fallen Nation 001-008 as v01-02 + 009-012 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194886.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:24 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194886\">#2194886 | A Strategist&#39;s Second Chance to Save His Fallen Nation 001-008 as v01-02 + 009-012 (Digital-Compilation) (Oak)</a> | 551.5 MiB | Literature - English-translated | C414764C8CD30127C1F7DE869E6ECD6990E44D08",
+    "guid": "https://nyaa.si/view/2194886",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194885": {
+    "id": "2194885",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726192,
+    "title": "A Strategist's Second Chance to Save His Fallen Nation 001-012 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194885.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:20 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194885\">#2194885 | A Strategist&#39;s Second Chance to Save His Fallen Nation 001-012 (2026) (Digital) (Oak)</a> | 533.5 MiB | Literature - English-translated | 3B8080DEBB1580FDCBF2E1EBA05944B92254B429",
+    "guid": "https://nyaa.si/view/2194885",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194884": {
+    "id": "2194884",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726193,
+    "title": "A Mysterious Job Called Oda Nobunaga 001-011 as v01-02 (Digital-Compilation) (Oak)",
+    "link": "https://nyaa.si/download/2194884.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:17 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194884\">#2194884 | A Mysterious Job Called Oda Nobunaga 001-011 as v01-02 (Digital-Compilation) (Oak)</a> | 330.2 MiB | Literature - English-translated | 45D85E7FD76DC044AEA0250A247ABA0423F39865",
+    "guid": "https://nyaa.si/view/2194884",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194883": {
+    "id": "2194883",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726193,
+    "title": "A Mysterious Job Called Oda Nobunaga 001-011 (2026) (Digital) (Oak)",
+    "link": "https://nyaa.si/download/2194883.torrent",
+    "pub_date": "Tue, 08 Dec 2026 05:35:12 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194883\">#2194883 | A Mysterious Job Called Oda Nobunaga 001-011 (2026) (Digital) (Oak)</a> | 322.2 MiB | Literature - English-translated | 5BD26B09367FBB2F4C97D938D0D8076DA554A892",
+    "guid": "https://nyaa.si/view/2194883",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194878": {
+    "id": "2194878",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726194,
+    "title": "Weekly Alpha Manga Chapter Updates - Weeks 48-49 2026 (Digital) (Anon)",
+    "link": "https://nyaa.si/download/2194878.torrent",
+    "pub_date": "Tue, 08 Dec 2026 04:33:45 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194878\">#2194878 | Weekly Alpha Manga Chapter Updates - Weeks 48-49 2026 (Digital) (Anon)</a> | 566.4 MiB | Literature - English-translated | 196D225EEDB8128E2AF45FCD2F314AFB37CD63A8",
+    "guid": "https://nyaa.si/view/2194878",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194870": {
+    "id": "2194870",
+    "formats": [
+      "novel"
+    ],
+    "extensions": [
+      ".epub"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .epub",
+    "checked_at": 1796726194,
+    "title": "86--EIGHTY-SIX v01-14 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194870.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:41:51 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194870\">#2194870 | 86--EIGHTY-SIX v01-14 [Yen Press] [Stick]</a> | 151.0 MiB | Literature - English-translated | 689C581F7E169C7B4D90C57CFE5B5DB403B4899A",
+    "guid": "https://nyaa.si/view/2194870",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194869": {
+    "id": "2194869",
+    "formats": [
+      "novel"
+    ],
+    "extensions": [
+      ".epub"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .epub",
+    "checked_at": 1796726195,
+    "title": "Re:ZERO -Starting Life in Another World- v01-30 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194869.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:41:43 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194869\">#2194869 | Re:ZERO -Starting Life in Another World- v01-30 [Yen Press] [Stick]</a> | 412.1 MiB | Literature - English-translated | 657F067D92599AB1240AB701F85670899BCF171B",
+    "guid": "https://nyaa.si/view/2194869",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194868": {
+    "id": "2194868",
+    "formats": [
+      "novel"
+    ],
+    "extensions": [
+      ".epub"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .epub",
+    "checked_at": 1796726195,
+    "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? - Familia Chronicle v01-04 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194868.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:41:36 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194868\">#2194868 | Is It Wrong to Try to Pick Up Girls in a Dungeon? - Familia Chronicle v01-04 [Yen Press] [Stick]</a> | 43.9 MiB | Literature - English-translated | BF0D564AE7A9A9AC65AD8F91A25544E6545AE74A",
+    "guid": "https://nyaa.si/view/2194868",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194867": {
+    "id": "2194867",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726196,
+    "title": "Wistoria - Wand and Sword—GrimoActa v01 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194867.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:41:23 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194867\">#2194867 | Wistoria - Wand and Sword—GrimoActa v01 [Yen Press] [Stick]</a> | 23.6 MiB | Literature - English-translated | 7199766EED52EDC09D93227C46356C028EE5EBE5",
+    "guid": "https://nyaa.si/view/2194867",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194866": {
+    "id": "2194866",
+    "formats": [
+      "novel"
+    ],
+    "extensions": [
+      ".epub"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .epub",
+    "checked_at": 1796726197,
+    "title": "Playful Relationships v01 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194866.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:41:12 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194866\">#2194866 | Playful Relationships v01 [Yen Press] [Stick]</a> | 10.8 MiB | Literature - English-translated | FEF5A0DCD39C07D39B0B656C3672581F1972D1CA",
+    "guid": "https://nyaa.si/view/2194866",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194865": {
+    "id": "2194865",
+    "formats": [
+      "novel"
+    ],
+    "extensions": [
+      ".epub"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .epub",
+    "checked_at": 1796726197,
+    "title": "The Immortal Witch Would Sacrifice Ten Thousand Lives to Fulfill a Simple Wish [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194865.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:41:02 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194865\">#2194865 | The Immortal Witch Would Sacrifice Ten Thousand Lives to Fulfill a Simple Wish [Yen Press] [Stick]</a> | 12.6 MiB | Literature - English-translated | 0D9C771CE4D46BF49FFA666D8AB81D207D899201",
+    "guid": "https://nyaa.si/view/2194865",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194863": {
+    "id": "2194863",
+    "formats": [
+      "novel"
+    ],
+    "extensions": [
+      ".epub"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .epub",
+    "checked_at": 1796726198,
+    "title": "Shino & Ren - Future v01 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194863.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:40:51 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194863\">#2194863 | Shino &amp; Ren - Future v01 [Yen Press] [Stick]</a> | 10.9 MiB | Literature - English-translated | D0B6BE50C6FCF36F87B8DFFA93531F2C19C75049",
+    "guid": "https://nyaa.si/view/2194863",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194861": {
+    "id": "2194861",
+    "formats": [
+      "novel"
+    ],
+    "extensions": [
+      ".epub"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .epub",
+    "checked_at": 1796726198,
+    "title": "Classroom for Heroes v01-07 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194861.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:40:35 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194861\">#2194861 | Classroom for Heroes v01-07 [Yen Press] [Stick]</a> | 86.2 MiB | Literature - English-translated | 82E92F8EFEA52A9CAAAAC8EF58A4B44B7DFD9CA6",
+    "guid": "https://nyaa.si/view/2194861",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194860": {
+    "id": "2194860",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726199,
+    "title": "Shanti Series v01-02 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194860.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:40:24 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194860\">#2194860 | Shanti Series v01-02 [Yen Press] [Stick]</a> | 43.9 MiB | Literature - English-translated | 2FD2065D09EEE8FF0981D4E27C1A22980DB73B6B",
+    "guid": "https://nyaa.si/view/2194860",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194859": {
+    "id": "2194859",
+    "formats": [],
+    "extensions": [],
+    "status": "unknown",
+    "reason": "No torrent-file-list container was found on the detail page.",
+    "checked_at": 1796726199,
+    "title": "Tale of the Wizrain Kingdom - The Nation’s Dragon Guardian Is Reborn as a Downtrodden Young Lady v01 [Yen Press] [Stick]",
+    "link": "https://nyaa.si/download/2194859.torrent",
+    "pub_date": "Tue, 08 Dec 2026 03:40:11 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194859\">#2194859 | Tale of the Wizrain Kingdom - The Nation’s Dragon Guardian Is Reborn as a Downtrodden Young Lady v01 [Yen Press] [Stick]</a> | 15.9 MiB | Literature - English-translated | FC13EBD8E74ED10CD1E7207167033759C9F38EA3",
+    "guid": "https://nyaa.si/view/2194859",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194840": {
+    "id": "2194840",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726200,
+    "title": "Inbi na Doukutsu no Sono Oku de | Inside the Tentacle Cave v01-08 (2023-2026) (Digital) (1r0n, Ushi)",
+    "link": "https://nyaa.si/download/2194840.torrent",
+    "pub_date": "Tue, 08 Dec 2026 00:01:27 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194840\">#2194840 | Inbi na Doukutsu no Sono Oku de | Inside the Tentacle Cave v01-08 (2023-2026) (Digital) (1r0n, Ushi)</a> | 1.9 GiB | Literature - English-translated | B3272A733C6F98E8193AA31C876746453B730FC5",
+    "guid": "https://nyaa.si/view/2194840",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194839": {
+    "id": "2194839",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726200,
+    "title": "Kazoku Senki | Game of Familia v01-09 (2023-2026) (Digital) (1r0n, Ushi)",
+    "link": "https://nyaa.si/download/2194839.torrent",
+    "pub_date": "Tue, 08 Dec 2026 00:00:34 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194839\">#2194839 | Kazoku Senki | Game of Familia v01-09 (2023-2026) (Digital) (1r0n, Ushi)</a> | 822.0 MiB | Literature - English-translated | AB3AF9BD28B9D31FE384E7CD1B1A965F5CEDD9A8",
+    "guid": "https://nyaa.si/view/2194839",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194838": {
+    "id": "2194838",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726201,
+    "title": "CITY v01-14 (2018-2026) (Digital) (danke-Empire, Ushi)",
+    "link": "https://nyaa.si/download/2194838.torrent",
+    "pub_date": "Mon, 07 Dec 2026 23:59:25 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194838\">#2194838 | CITY v01-14 (2018-2026) (Digital) (danke-Empire, Ushi)</a> | 3.2 GiB | Literature - English-translated | 29861BD6C51FFD9379293597387873C26B896A85",
+    "guid": "https://nyaa.si/view/2194838",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
+  },
+  "2194837": {
+    "id": "2194837",
+    "formats": [
+      "manga"
+    ],
+    "extensions": [
+      ".cbz"
+    ],
+    "status": "classified",
+    "reason": "Matched file extensions: .cbz",
+    "checked_at": 1796726202,
+    "title": "Blades of the Guardians v01-04 (2026) (Digital) (Ushi)",
+    "link": "https://nyaa.si/download/2194837.torrent",
+    "pub_date": "Mon, 07 Dec 2026 23:57:52 -0000",
+    "description": "<a href=\"https://nyaa.si/view/2194837\">#2194837 | Blades of the Guardians v01-04 (2026) (Digital) (Ushi)</a> | 1.7 GiB | Literature - English-translated | 18857A2EBD5E804C55438179005BB9E678F76219",
+    "guid": "https://nyaa.si/view/2194837",
+    "last_seen": 1796726166,
+    "first_seen": 1796726166
   }
 }
